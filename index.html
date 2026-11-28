@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ロケめぐ サポート</title>
+  <meta name="description" content="ロケめぐ – ドラマ・映画・アニメのロケ地を地図で探すiOSアプリのサポートページ。よくある質問・投稿ルール・プライバシーポリシー・お問い合わせ。">
+  <style>
+    :root {
+      --bg: #fbf8f2;
+      --bg-card: #ffffff;
+      --text: #1b2238;
+      --text-muted: #5d6478;
+      --accent: #d98a1c;
+      --accent-dim: rgba(217,138,28,0.12);
+      --ink: #1f2a4a;
+      --border: rgba(27,34,56,0.10);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0e1222;
+        --bg-card: #171c30;
+        --text: #e9ebf2;
+        --text-muted: #9aa0b4;
+        --accent: #f0a640;
+        --accent-dim: rgba(240,166,64,0.15);
+        --ink: #e9ebf2;
+        --border: rgba(255,255,255,0.08);
+      }
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container { max-width: 680px; margin: 0 auto; padding: 0 20px; }
+    header { border-bottom: 1px solid var(--border); position: sticky; top: 0; background: var(--bg); z-index: 10; }
+    .header-inner { display: flex; align-items: center; gap: 10px; height: 56px; }
+    .header-inner img { width: 32px; height: 32px; border-radius: 8px; }
+    .header-inner strong { font-size: 17px; color: var(--ink); }
+    nav { margin-left: auto; display: flex; gap: 14px; font-size: 14px; }
+    nav a { color: var(--text-muted); text-decoration: none; }
+    .hero { text-align: center; padding: 48px 0 32px; }
+    .hero img { width: 112px; height: 112px; border-radius: 26px; box-shadow: 0 10px 30px rgba(0,0,0,0.18); }
+    .hero h1 { font-size: 26px; margin-top: 18px; color: var(--ink); }
+    .hero p { color: var(--text-muted); margin-top: 8px; }
+    section { padding: 28px 0; border-top: 1px solid var(--border); }
+    h2 { font-size: 20px; margin-bottom: 14px; color: var(--ink); }
+    h3 { font-size: 16px; margin: 18px 0 6px; }
+    p, li { font-size: 15px; }
+    ul { padding-left: 1.3em; }
+    li { margin: 4px 0; }
+    details { background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px; padding: 12px 16px; margin: 10px 0; }
+    summary { cursor: pointer; font-weight: 600; }
+    details p { margin-top: 8px; color: var(--text-muted); }
+    .card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px; padding: 16px; }
+    a { color: var(--accent); }
+    .contact { display: inline-block; margin-top: 8px; padding: 10px 18px; background: var(--accent); color: #fff; border-radius: 999px; text-decoration: none; font-weight: 600; }
+    footer { padding: 32px 0 48px; color: var(--text-muted); font-size: 13px; text-align: center; border-top: 1px solid var(--border); }
+  </style>
+</head>
+<body>
+<header>
+  <div class="container header-inner">
+    <img src="icon.png" alt="">
+    <strong>ロケめぐ</strong>
+    <nav>
+      <a href="#faq">FAQ</a>
+      <a href="#rules">投稿ルール</a>
+      <a href="#privacy">プライバシー</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <div class="hero">
+    <img src="icon.png" alt="ロケめぐのアイコン">
+    <h1>ロケめぐ</h1>
+    <p>ドラマ・映画・アニメのロケ地を地図で探して、めぐるためのアプリ。</p>
+  </div>
+
+  <section id="about">
+    <h2>できること</h2>
+    <ul>
+      <li>地図でロケ地・聖地を探す（作品名・出演者名・地名で検索）</li>
+      <li>どの作品のどんな場面で使われたかを確認する</li>
+      <li>行きたい場所をブックマーク、行った場所を記録</li>
+      <li>Google マップ／Apple マップで経路を表示</li>
+      <li>ログインして、ロケ地・作品・写真を投稿（運営の確認後に公開）</li>
+    </ul>
+  </section>
+
+  <section id="faq">
+    <h2>よくある質問</h2>
+    <details>
+      <summary>ログインしないと使えませんか？</summary>
+      <p>地図の閲覧・検索・ブックマークはログインなしで使えます。投稿・通報・ブロックのときだけ Apple でサインインが必要です。</p>
+    </details>
+    <details>
+      <summary>投稿したのに地図に出てきません。</summary>
+      <p>投稿は運営が内容を確認してから公開します。公開までお時間をいただくことがあります。投稿ルールに合わない内容は公開しません。</p>
+    </details>
+    <details>
+      <summary>情報が間違っている場所を見つけました。</summary>
+      <p>ロケ地の詳細画面の「通報」から内容を送ってください。確認して修正・削除します。</p>
+    </details>
+    <details>
+      <summary>アニメの場所は撮影地ですか？</summary>
+      <p>アニメの場所は、作品の舞台のモデルになったとされる場所です。実写の撮影地ではありません。</p>
+    </details>
+    <details>
+      <summary>現在地は保存されますか？</summary>
+      <p>現在地は地図に自分の位置を出すためだけに端末内で使い、サーバーには送りません。</p>
+    </details>
+    <details>
+      <summary>アカウントを削除したい。</summary>
+      <p>マイページの「アカウントを削除」から、いつでも削除できます。プロフィール・投稿・写真もあわせて削除されます。</p>
+    </details>
+    <details>
+      <summary>ロケ地を訪ねるときの注意は？</summary>
+      <p>お寺・神社・お店・住宅地などは撮影や立ち入りの決まりがある場所もあります。現地の案内に従い、私有地には入らず、地域の方の迷惑にならないようにお願いします。</p>
+    </details>
+  </section>
+
+  <section id="rules">
+    <h2>投稿ルール</h2>
+    <div class="card">
+      <p>次のような投稿は公開せず、削除することがあります。繰り返す場合は利用を停止します。</p>
+      <ul>
+        <li>事実と異なる情報、確認できない情報</li>
+        <li>個人の住宅・私有地など、立ち入りや迷惑につながる場所</li>
+        <li>他人の顔や車のナンバーがはっきり写った写真</li>
+        <li>他人が撮った写真・他サイトの文章の無断転載</li>
+        <li>誹謗中傷、差別、わいせつ、暴力的な内容、宣伝・スパム</li>
+        <li>まだ放送・公開されていない作品の重大なネタバレ（ネタバレ設定を使わないもの）</li>
+      </ul>
+      <p style="margin-top:10px">不適切な投稿や利用者は、アプリ内の「通報」「ブロック」から知らせてください。通報は原則24時間以内に確認し、必要に応じて投稿の削除や利用停止を行います。</p>
+    </div>
+  </section>
+
+  <section id="privacy">
+    <h2>プライバシーポリシー</h2>
+    <p>ロケめぐ（以下「本アプリ」）は、利用者の情報を次のとおり扱います。</p>
+
+    <h3>1. 取得する情報</h3>
+    <ul>
+      <li><strong>位置情報</strong>：地図に現在地を表示するために端末内で使います。サーバーへの送信・保存はしません。</li>
+      <li><strong>アカウント情報</strong>：Apple でサインインしたときに発行される識別子（メールアドレスを共有した場合はそのメールアドレス）と、利用者が設定した表示名。</li>
+      <li><strong>投稿内容</strong>：利用者が投稿したロケ地・作品・場面の説明・写真、通報の内容、ブロックした利用者の情報。</li>
+      <li><strong>広告に関する情報</strong>：広告配信のため、広告配信事業者が端末情報や広告の表示・タップなどの情報を取得します。</li>
+    </ul>
+    <p>ブックマーク・訪問記録・非表示の設定は端末内にのみ保存します。</p>
+
+    <h3>2. 利用目的</h3>
+    <ul>
+      <li>投稿の表示、投稿者の識別、不正利用の防止と通報への対応</li>
+      <li>お問い合わせへの対応</li>
+      <li>広告の配信</li>
+    </ul>
+
+    <h3>3. 外部サービス</h3>
+    <ul>
+      <li><strong>Supabase</strong>：アカウント・投稿・写真の保存に使います。（<a href="https://supabase.com/privacy" target="_blank" rel="noopener">プライバシーポリシー</a>）</li>
+      <li><strong>Unity Ads</strong>：広告の配信に使います。本アプリはトラッキングの許可を求めず、利用者の興味に合わせた広告（パーソナライズド広告）を無効にして配信します。（<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener">プライバシーポリシー</a>）</li>
+      <li><strong>Apple（Sign in with Apple・マップ）</strong>：サインインと地図・地名検索に使います。</li>
+    </ul>
+
+    <h3>4. 第三者への提供</h3>
+    <p>法令に基づく場合を除き、上記の外部サービス以外の第三者に個人情報を提供しません。投稿した内容（表示名を含む）は、ほかの利用者に公開されます。</p>
+
+    <h3>5. 削除</h3>
+    <p>アプリ内のマイページからアカウントを削除すると、アカウント情報・投稿・写真をサーバーから削除します。個別の投稿の削除はお問い合わせからも受け付けます。</p>
+
+    <h3>6. ロケ地情報の出典</h3>
+    <p>ロケ地の情報は、自治体やフィルムコミッションが公開している情報などをもとに、事実（場所・作品・出演者など）を整理し、場面の説明は本アプリが独自に作成しています。出典はアプリ内に表示しています。権利者の方で掲載に問題がある場合は、お問い合わせください。</p>
+
+    <h3>7. 改定</h3>
+    <p>本ポリシーを改定した場合は、このページでお知らせします。</p>
+    <p style="margin-top:8px;color:var(--text-muted)">制定日：2026年11月28日</p>
+  </section>
+
+  <section id="contact">
+    <h2>お問い合わせ</h2>
+    <p>不具合・掲載内容の修正・削除依頼などは、メールでご連絡ください。</p>
+    <a class="contact" href="mailto:tajimaru1209@gmail.com?subject=%E3%83%AD%E3%82%B1%E3%82%81%E3%81%90%20%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B">メールで問い合わせる</a>
+  </section>
+</main>
+
+<footer>
+  <div class="container">© 2026 ロケめぐ. All rights reserved.</div>
+</footer>
+</body>
+</html>
